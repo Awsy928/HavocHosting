@@ -1,0 +1,124 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;900&display=swap');
+
+:root{
+  --main:#0a5cff;
+  --bg:#0f172a;
+  --card:#1e293b;
+  --text:#ffffff;
+}
+
+.light{
+  --bg:#f5f7fb;
+  --card:#ffffff;
+  --text:#0f172a;
+}
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:'Cairo',sans-serif;
+}
+
+body{
+  background:var(--bg);
+  color:var(--text);
+  transition:.3s;
+}
+
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  padding:18px 6%;
+  background:rgba(0,0,0,.4);
+  backdrop-filter:blur(10px);
+}
+
+.logo{
+  font-size:26px;
+  font-weight:900;
+  color:var(--main);
+}
+
+.menu a{
+  margin:0 10px;
+  color:var(--text);
+  text-decoration:none;
+  font-weight:700;
+}
+
+.toggle{
+  cursor:pointer;
+  font-size:18px;
+}
+
+section{
+  padding:80px 6%;
+}
+
+.title{
+  font-size:42px;
+  font-weight:900;
+  margin-bottom:15px;
+}
+
+.subtitle{
+  opacity:.85;
+  max-width:700px;
+}
+
+.grid{
+  margin-top:40px;
+  display:grid;
+  grid-template-columns:repeat(auto-fit,minmax(260px,1fr));
+  gap:30px;
+}
+
+.card{
+  background:var(--card);
+  border-radius:20px;
+  padding:30px;
+  transition:.3s;
+}
+
+.card:hover{
+  transform:translateY(-10px);
+}
+
+.card h3{
+  color:var(--main);
+  font-size:24px;
+  margin-bottom:10px;
+}
+
+.card ul{
+  list-style:none;
+  margin:15px 0;
+}
+
+.card ul li{
+  margin:6px 0;
+}
+
+.price{
+  font-size:22px;
+  font-weight:900;
+}
+
+.btn{
+  display:inline-block;
+  margin-top:15px;
+  padding:12px 22px;
+  background:var(--main);
+  color:white;
+  text-decoration:none;
+  border-radius:12px;
+  font-weight:700;
+}
+
+footer{
+  text-align:center;
+  padding:25px;
+  opacity:.8;
+}
